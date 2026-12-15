@@ -19,3 +19,7 @@ A cron-driven pipeline that logs a daily forecast and the observed temperature, 
 - `historical_fc_accuracy.tsv` is the accumulated result.
 
 The two PDFs are the write-ups submitted for the course.
+
+## License
+
+MIT. See `LICENSE`.
